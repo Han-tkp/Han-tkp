@@ -37,6 +37,31 @@ git reset --hard
 
 </details>
 
+<br />
+
+### Daily Dev Cycle
+
+<table align="center">
+  <tr>
+    <td align="center" width="25%">
+      <img src="https://media1.tenor.com/m/BCQJFkjyNYwAAAAC/%D1%85%D0%B0%D0%BF%D0%BF%D0%B8-happy-cat.gif" height="125" alt="Happy cat" /><br />
+      <sub><b>Code compiles 1st try</b></sub>
+    </td>
+    <td align="center" width="25%">
+      <img src="https://media1.tenor.com/m/guJN3TkXpoUAAAAC/ai-cat-ait-cat-handshake.gif" height="125" alt="Cat handshake" /><br />
+      <sub><b>PR approved (LGTM)</b></sub>
+    </td>
+    <td align="center" width="25%">
+      <img src="https://media1.tenor.com/m/aGj-frNYMFEAAAAC/cat-cat-dance.gif" height="125" alt="Cat dance vibe" /><br />
+      <sub><b>Friday 17:00 vibe</b></sub>
+    </td>
+    <td align="center" width="25%">
+      <img src="https://media1.tenor.com/m/GQAsycjoZG8AAAAC/scuba-scuba-cat.gif" height="125" alt="Scuba cat dance" /><br />
+      <sub><b>Deep diving legacy code</b></sub>
+    </td>
+  </tr>
+</table>
+
 ---
 
 <p align="center">
