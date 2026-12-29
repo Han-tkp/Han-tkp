@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="90" viewBox="0 0 380 90" role="img" aria-label="Panic mode deployment progress">
+  <defs>
+    <clipPath id="bar-clip">
+      <rect x="18" y="45" width="344" height="12" rx="6" />
+    </clipPath>
+    <style>
+      .mono {
+        font-family: 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, Menlo, monospace;
+      }
+      .dot {
+        animation: dotPulse 0.6s ease-in-out infinite alternate;
+      }
+      .msg1 {
+        opacity: 0;
+        animation: cycle1 6s linear infinite;
+      }
+      .msg2 {
+        opacity: 0;
+        animation: cycle2 6s linear infinite;
+      }
+      .msg3 {
+        opacity: 0;
+        animation: cycle3 6s linear infinite;
+      }
+      .bar-runner {
+        animation: panicRun 1.4s ease-in-out infinite, panicColor 6s linear infinite;
+      }
+
+      @keyframes dotPulse {
+        0% { opacity: 0.35; }
+        100% { opacity: 1; }
+      }
+      @keyframes cycle1 {
+        0%, 30% { opacity: 1; }
+        33%, 100% { opacity: 0; }
+      }
+      @keyframes cycle2 {
+        0%, 32% { opacity: 0; }
+        34%, 63% { opacity: 1; }
+        66%, 100% { opacity: 0; }
+      }
+      @keyframes cycle3 {
+        0%, 65% { opacity: 0; }
+        67%, 97% { opacity: 1; }
+        100% { opacity: 0; }
+      }
+      @keyframes panicRun {
+        0% { transform: translateX(-110px); }
+        50% { transform: translateX(350px); }
+        100% { transform: translateX(-110px); }
+      }
+      @keyframes panicColor {
+        0%, 32% { fill: #58a6ff; }
+        33%, 65% { fill: #f85149; }
+        66%, 100% { fill: #3fb950; }
+      }
+    </style>
+  </defs>
+
+  <!-- Card Background -->
+  <rect x="1" y="1" width="378" height="88" rx="10" fill="#0d1117" stroke="#30363d" stroke-width="1.2" />
+
+  <!-- Top Status Row -->
+  <circle cx="24" cy="26" r="4.5" fill="#f85149" class="dot" />
+
+  <text x="38" y="30" class="mono msg1" font-size="12.5" font-weight="600" fill="#58a6ff">Deploying to prod...</text>
+  <text x="38" y="30" class="mono msg2" font-size="12.5" font-weight="700" fill="#f85149">ROLLBACK! ROLLBACK!</text>
+  <text x="38" y="30" class="mono msg3" font-size="12.5" font-weight="600" fill="#3fb950">Pretending nothing happened...</text>
+
+  <!-- Progress Track -->
+  <rect x="18" y="45" width="344" height="12" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1" />
+
+  <!-- Animated Frantic Bar -->
+  <g clip-path="url(#bar-clip)">
+    <rect x="18" y="45" width="110" height="12" rx="6" fill="#f85149" class="bar-runner" />
+  </g>
+
+  <!-- Footer Metadata -->
+  <text x="18" y="75" class="mono" font-size="10" fill="#8b949e">PIPELINE: PANIC_MODE</text>
+  <text x="362" y="75" text-anchor="end" class="mono" font-size="10" fill="#d29922">EXIT_CODE: MAYBE</text>
+</svg>

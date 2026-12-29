@@ -13,14 +13,22 @@
 
 <br />
 
+<img align="right" width="210" src="./assets/this-is-fine.svg" alt="Prod is fine" />
+
 ### Tools I Pretend to Master
 
 <p>
   <img src="https://skillicons.dev/icons?i=ts,python,rust,git,linux&theme=dark" alt="Tech Stack" />
 </p>
 
+<br clear="right" />
+
 <details>
   <summary>🚨 Click to view my secret production fix</summary>
+
+<p>
+  <img src="./assets/panic-mode.svg" alt="Panic mode progress" width="380" />
+</p>
 
 ```bash
 git reset --hard
