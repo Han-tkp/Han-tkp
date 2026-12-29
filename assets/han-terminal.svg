@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="330" viewBox="0 0 760 330" role="img" aria-label="han@localhost terminal status">
+  <defs>
+    <clipPath id="window-clip">
+      <rect x="1" y="1" width="758" height="328" rx="12" />
+    </clipPath>
+    <style>
+      .mono {
+        font-family: 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace;
+        font-size: 14px;
+      }
+      .title {
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+        font-size: 12.5px;
+        font-weight: 500;
+        fill: #8b949e;
+      }
+      .green { fill: #3fb950; }
+      .blue { fill: #58a6ff; }
+      .red { fill: #f85149; }
+      .yellow { fill: #d29922; }
+      .muted { fill: #8b949e; }
+      .text { fill: #e6edf3; }
+      .bold { font-weight: 700; }
+
+      .line {
+        opacity: 0;
+        animation: fadeIn 0.3s ease-out forwards;
+      }
+      .l1 { animation-delay: 0.1s; }
+      .l2 { animation-delay: 0.3s; }
+      .l3 { animation-delay: 0.5s; }
+      .l4 { animation-delay: 0.7s; }
+      .l5 { animation-delay: 0.9s; }
+      .l6 { animation-delay: 1.1s; }
+      .l7 { animation-delay: 1.3s; }
+      .l8 { animation-delay: 1.5s; }
+
+      .cursor {
+        animation: blink 1s step-end infinite;
+      }
+      .pulse {
+        animation: pulseWarn 2.2s ease-in-out infinite;
+      }
+
+      @keyframes fadeIn {
+        from { opacity: 0; }
+        to { opacity: 1; }
+      }
+      @keyframes blink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      @keyframes pulseWarn {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.6; }
+      }
+    </style>
+  </defs>
+
+  <!-- Window Background -->
+  <g clip-path="url(#window-clip)">
+    <rect x="0" y="0" width="760" height="330" fill="#0d1117" />
+    <!-- Title Bar -->
+    <rect x="0" y="0" width="760" height="38" fill="#161b22" />
+    <line x1="0" y1="38" x2="760" y2="38" stroke="#30363d" stroke-width="1" />
+  </g>
+
+  <!-- Outer Border -->
+  <rect x="1" y="1" width="758" height="328" rx="12" fill="none" stroke="#30363d" stroke-width="1.2" />
+
+  <!-- macOS Traffic Lights -->
+  <circle cx="22" cy="19" r="6" fill="#f85149" />
+  <circle cx="42" cy="19" r="6" fill="#d29922" />
+  <circle cx="62" cy="19" r="6" fill="#3fb950" />
+
+  <!-- Window Title -->
+  <text x="380" y="23" text-anchor="middle" class="title">han@localhost: ~ — zsh</text>
+
+  <!-- Command Line 1 -->
+  <g class="line l1">
+    <text x="26" y="72" class="mono">
+      <tspan class="green bold">han@localhost</tspan><tspan class="muted">:</tspan><tspan class="blue bold">~</tspan><tspan class="muted">$ </tspan><tspan class="text">hanfetch --status</tspan>
+    </text>
+  </g>
+
+  <!-- Divider -->
+  <g class="line l1">
+    <line x1="26" y1="88" x2="734" y2="88" stroke="#21262d" stroke-width="1" />
+  </g>
+
+  <!-- Status Rows -->
+  <g class="line l2">
+    <text x="26" y="116" class="mono">
+      <tspan class="blue bold">OS</tspan><tspan x="142" class="muted">:</tspan><tspan x="158" class="text">Linux (and vibes)</tspan>
+    </text>
+  </g>
+
+  <g class="line l3">
+    <text x="26" y="144" class="mono">
+      <tspan class="blue bold">Sleep</tspan><tspan x="142" class="muted">:</tspan><tspan x="158" class="red bold">404 Not Found</tspan>
+    </text>
+  </g>
+
+  <g class="line l4">
+    <text x="26" y="172" class="mono">
+      <tspan class="blue bold">Coffee Level</tspan><tspan x="142" class="muted">:</tspan><tspan x="158" class="red bold pulse">CRITICAL</tspan><tspan class="yellow"> [██████░░░░]</tspan>
+    </text>
+  </g>
+
+  <g class="line l5">
+    <text x="26" y="200" class="mono">
+      <tspan class="blue bold">Bugs Fixed</tspan><tspan x="142" class="muted">:</tspan><tspan x="158" class="green bold">1</tspan><tspan class="muted">  |  </tspan><tspan class="blue bold">Bugs Created:</tspan><tspan class="red bold"> 7</tspan>
+    </text>
+  </g>
+
+  <g class="line l6">
+    <text x="26" y="228" class="mono">
+      <tspan class="blue bold">Last Deploy</tspan><tspan x="142" class="muted">:</tspan><tspan x="158" class="yellow">Friday 17:59</tspan><tspan class="muted"> (wish me luck)</tspan>
+    </text>
+  </g>
+
+  <!-- Neofetch Color Swatches -->
+  <g class="line l7" transform="translate(26, 248)">
+    <rect x="0" y="0" width="22" height="12" rx="3" fill="#21262d" />
+    <rect x="28" y="0" width="22" height="12" rx="3" fill="#f85149" />
+    <rect x="56" y="0" width="22" height="12" rx="3" fill="#3fb950" />
+    <rect x="84" y="0" width="22" height="12" rx="3" fill="#d29922" />
+    <rect x="112" y="0" width="22" height="12" rx="3" fill="#58a6ff" />
+    <rect x="140" y="0" width="22" height="12" rx="3" fill="#bc8cff" />
+    <rect x="168" y="0" width="22" height="12" rx="3" fill="#39c5cf" />
+    <rect x="196" y="0" width="22" height="12" rx="3" fill="#e6edf3" />
+  </g>
+
+  <!-- Interactive Prompt + Blinking Cursor -->
+  <g class="line l8">
+    <text x="26" y="298" class="mono">
+      <tspan class="green bold">han@localhost</tspan><tspan class="muted">:</tspan><tspan class="blue bold">~</tspan><tspan class="muted">$ </tspan>
+    </text>
+    <rect x="166" y="285" width="9" height="16" rx="1.5" fill="#58a6ff" class="cursor" />
+  </g>
+</svg>
