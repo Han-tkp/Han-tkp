@@ -45,9 +45,9 @@
         100% { opacity: 0; }
       }
       @keyframes panicRun {
-        0% { transform: translateX(-110px); }
-        50% { transform: translateX(350px); }
-        100% { transform: translateX(-110px); }
+        0% { transform: translateX(0px); }
+        50% { transform: translateX(234px); }
+        100% { transform: translateX(0px); }
       }
       @keyframes panicColor {
         0%, 32% { fill: #58a6ff; }
